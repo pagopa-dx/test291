@@ -1,0 +1,14 @@
+{
+  "name": "test291",
+  "private": true,
+  "type": "module",
+  "description": "",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "@devcontainers/cli": "^0.86.0",
+    "@nx/eslint": "^22.7.1",
+    "@nx/js": "^22.7.1",
+    "@nx/vitest": "^22.7.1",
+    "nx": "22.7.1"
+  }
+}
